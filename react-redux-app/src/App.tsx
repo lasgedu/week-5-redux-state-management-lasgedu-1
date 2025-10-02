@@ -1,4 +1,4 @@
-import React from 'react';
+// ✅ No need for React import if you only use JSX
 import Counter from './components/Counter';
 
 function App() {
