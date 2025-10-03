@@ -11,18 +11,30 @@
   margin: auto;
 }
 
-button {
+.counterContainer h2 {
+  color: #000;
+  margin: 0;
+}
+
+.counterContainer button {
   padding: 10px 15px;
   margin: 5px;
   font-size: 16px;
   border: none;
   border-radius: 5px;
   cursor: pointer;
+  background-color: #1a1a1a;
+  color: white;
+  font-weight: 500;
+  transition: all 0.25s ease;
 }
 
-input {
-  padding: 10px;
-  font-size: 16px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
+.counterContainer button:hover {
+  background-color: #333;
+  border-color: #646cff;
+}
+
+.counterContainer button:active {
+  background-color: #000;
+  transform: scale(0.98);
 }
