@@ -1,6 +1,6 @@
-import { INCREMENT, DECREMENT, RESET } from '../actions/counterActions';
+import { INCREMENT, DECREMENT, RESET, SET_VALUE, CounterAction } from "../actions/counterActions";
 
-interface CounterState {
+export interface CounterState {
   value: number;
 }
 
@@ -8,14 +8,7 @@ const initialState: CounterState = {
   value: 0,
 };
 
-interface CounterAction {
-  type: string;
-}
-
-export const counterReducer = (
-  state = initialState,
-  action: CounterAction
-): CounterState => {
+export const counterReducer = (state = initialState, action: CounterAction): CounterState => {
   switch (action.type) {
     case INCREMENT:
       return { value: state.value + 1 };
@@ -23,6 +16,8 @@ export const counterReducer = (
       return { value: state.value - 1 };
     case RESET:
       return { value: 0 };
+    case SET_VALUE:
+      return { value: action.payload };
     default:
       return state;
   }

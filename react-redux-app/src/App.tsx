@@ -1,10 +1,12 @@
-// ✅ No need for React import if you only use JSX
-import Counter from './components/Counter';
+import React from "react";
+import Counter from "./components/Counter";
+import Auth from "./components/Auth";
 
 function App() {
   return (
-    <div style={{ padding: '2rem', textAlign: 'center' }}>
+    <div>
       <h1>React + Redux + TypeScript</h1>
+      <Auth />
       <Counter />
     </div>
   );
